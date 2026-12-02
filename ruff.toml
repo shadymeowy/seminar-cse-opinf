@@ -1,0 +1,6 @@
+line-length = 88
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# names come from `from utils import *`
+ignore = ["F405"]
